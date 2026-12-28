@@ -24,3 +24,9 @@ graph LR
 ### 3. [Khối Lớp 12 →](/curriculum/upper-secondary/grade-12)
 * **Trọng tâm:** Ứng dụng đạo hàm khảo sát hàm số, nguyên hàm - tích phân, hình học không gian Oxyz, hóa học polymer & phức chất, di truyền phân tử.
 * **Kịch bản AI:** Hệ thống sinh đề thi thử trắc nghiệm 4 định dạng mới của Bộ GD&ĐT (Trắc nghiệm nhiều lựa chọn, Trắc nghiệm Đúng/Sai, Trắc nghiệm Trả lời ngắn).
+
+---
+
+### 4. [Kế hoạch hệ thống web THPT 10–12 (bản v2) →](/curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2)
+
+MVP 90 ngày Vật lí + Hóa lớp 10, lộ trình 12 tháng với cổng kiểm chứng, ngân sách và KPI đo được. Lập từ kết quả Buổi 1–3 lớp bồi dưỡng THPT-62.
