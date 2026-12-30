@@ -27,6 +27,6 @@ graph LR
 
 ---
 
-### 4. [Kế hoạch hệ thống web THPT 10–12 (bản v2) →](/curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2)
+### 4. [Kế hoạch hệ thống web THPT 10–12 (bản v3) →](/curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v3)
 
-MVP 90 ngày Vật lí + Hóa lớp 10, lộ trình 12 tháng với cổng kiểm chứng, ngân sách và KPI đo được. Lập từ kết quả Buổi 1–3 lớp bồi dưỡng THPT-62.
+MVP 90 ngày với Vật lí 10 và Sinh học 10, sau đó mở rộng theo cổng kiểm chứng tới đủ 12 gói Toán, Vật lí, Hóa học, Sinh học lớp 10–12. Bản trước: [v2](/curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2).
