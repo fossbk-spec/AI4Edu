@@ -1,5 +1,7 @@
 # Kế hoạch xây dựng hệ thống web hỗ trợ dạy và học THPT (lớp 10–12) — Bản v2
 
+> ⚠️ **Đã được thay bằng [bản v3](./ke-hoach-he-thong-web-thpt-10-12-v3).** Giữ lại để tra cứu.
+
 > **Phiên bản:** 2.0 · **Ngày lập:** 28/12/2026 · **Trạng thái:** Đề xuất chờ phê duyệt
 > **Thay thế:** Bản v1 ngày 27/12/2026 (`ke-hoach-he-thong-web-thpt-10-12.docx`)
 > **Căn cứ:** Kết quả Buổi 1, 2, 3 — Lớp bồi dưỡng THPT-62 (Vinh, 26–28/12/2026) và khảo sát đầu khóa 58 giáo viên
