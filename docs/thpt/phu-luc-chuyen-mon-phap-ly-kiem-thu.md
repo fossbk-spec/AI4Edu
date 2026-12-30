@@ -1,30 +1,30 @@
 ---
 title: "AI4Edu THPT — Phụ lục chuyên môn, pháp lý và kiểm thử"
-description: "Phụ lục của kế hoạch web THPT 10–12 bản v2: 12 gói nội dung, căn cứ pháp lý, mô hình dữ liệu và ca kiểm thử"
+description: "Phụ lục của kế hoạch web THPT 10–12 bản v3: 12 gói nội dung, căn cứ pháp lý, mô hình dữ liệu và ca kiểm thử"
 ---
 
 # AI4Edu THPT — Phụ lục chuyên môn, pháp lý và kiểm thử
 
-> **Cập nhật:** 29/12/2026 · **Trạng thái:** Dự thảo, chờ chủ nhiệm và giáo viên bộ môn duyệt
-> **Kế hoạch chính:** [Kế hoạch hệ thống web THPT 10–12, bản v2](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2)
+> **Cập nhật:** 30/12/2026 · **Trạng thái:** Dự thảo, chờ chủ nhiệm và giáo viên bộ môn duyệt
+> **Kế hoạch chính:** [Kế hoạch hệ thống web THPT 10–12, bản v3](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v3)
 > **Nguồn gốc:** Rút gọn từ đề án tổng hợp ngày 27/12/2026 sau review độc lập. Bản đầy đủ còn trong lịch sử Git, commit `703ff12`.
 
 ## I. Vai trò của phụ lục
 
 Kế hoạch chính quyết định **phạm vi MVP, công nghệ, mốc thời gian, ngân sách và cổng dừng**. Phụ lục này cung cấp nội dung chuyên môn của 12 gói, căn cứ pháp lý, mô hình dữ liệu tham chiếu và ca kiểm thử. Nếu hai tài liệu khác nhau về phạm vi hoặc lịch, làm theo kế hoạch chính.
 
-12 gói (Toán, Vật lí, Hóa học, Sinh học × lớp 10, 11, 12) là bản đồ nội dung dài hạn. MVP chỉ làm Vật lí 10 và Hóa học 10; các gói khác mở theo cổng của kế hoạch chính.
+12 gói (Toán, Vật lí, Hóa học, Sinh học × lớp 10, 11, 12) là bản đồ nội dung dài hạn. MVP chỉ làm Vật lí 10 và Sinh học 10, phần học kì II; các gói khác, gồm Hóa học 10, mở theo mục 7 của kế hoạch chính.
 
-### 1.1. Đề xuất sửa kế hoạch chính
+### 1.1. Quy tắc đã đưa vào kế hoạch chính
 
-Các mục dưới đây **chưa có hiệu lực** cho đến khi chủ nhiệm duyệt và sửa kế hoạch chính.
+Bốn đề xuất của phụ lục đã được chủ nhiệm duyệt cùng bản v3 ngày 30/12/2026:
 
-| # | Kế hoạch chính hiện ghi | Đề xuất | Lý do |
-|---|---|---|---|
-| 1 | Kiểm duyệt một cấp | Giữ một cấp, nhưng người duyệt phải khác người soạn và tự giải lại câu hỏi trước khi xem đáp án | Tự duyệt bài của mình dễ bỏ sót lỗi; cách này không thêm cấp duyệt |
-| 2 | Pilot 4–6 lớp học sinh | Chạy với dữ liệu giả trước; chỉ cho học sinh thật dùng khi trường đã duyệt quy chế dữ liệu | Mã lớp hoặc mã ẩn danh vẫn có thể bị ghép để nhận ra học sinh |
-| 3 | Trần 10 phút/câu, 200 câu | Đo thời gian duyệt thật trên 20 câu đầu rồi mới chốt số lượng | 200 câu × 10 phút là khoảng 33 giờ duyệt, chưa tính sửa và duyệt lại |
-| 4 | Phân quyền ở sprint 1 | Giữ nguyên; không nhập đáp án thật trước khi test phân quyền đạt | Tránh có dữ liệu đáp án khi chưa có lớp bảo vệ |
+| # | Quy tắc | Vị trí trong bản v3 |
+|---|---|---|
+| 1 | Người duyệt khác người soạn và tự giải trước khi xem đáp án | Mục 6.6 |
+| 2 | Dùng dữ liệu giả cho đến khi trường duyệt quy chế dữ liệu | Mục 7.2 và mục 10 |
+| 3 | Đo thời gian duyệt trên 30 câu đầu rồi điều chỉnh số câu | Mục 6.6 |
+| 4 | Chỉ nạp đáp án thật sau khi test phân quyền đạt | Mục 7.2 và mục 10 |
 
 ### 1.2. Mức độ kiểm chứng
 
@@ -165,7 +165,8 @@ Cột nội dung lấy theo cột lớp 10–12 (NC1). Chữ cái a, b suy từ 
 | Biến dạng vật rắn | Đồ thị lực–độ dãn và vùng áp dụng mô hình đàn hồi. |
 
 - **YCCĐ minh họa:** đọc đồ thị chuyển động, dùng kết quả thí nghiệm/số liệu để lý giải quan hệ lực–khối lượng–gia tốc, phân tích chuyển hóa năng lượng, xác định và giải thích sai số.
-- **MVP PHY10-01:** Động học/đồ thị v–t. 1 KHBD, 1 mô phỏng thay tham số với đồ thị, 1 phiếu offline, 15 câu hỏi (5 nhận biết, 5 thông hiểu, 5 vận dụng – tỷ lệ đề nghị cho ngân hàng luyện, không áp đặt cho đề chính thức), 1 nhiệm vụ thực hành phân tích bảng số liệu.
+- **Gói mẫu PHY10-01 (giai đoạn 2, dùng cho học kì I):** Động học/đồ thị v–t. 1 KHBD, 1 mô phỏng thay tham số với đồ thị, 1 phiếu offline, 15 câu hỏi (5 nhận biết, 5 thông hiểu, 5 vận dụng – tỷ lệ đề nghị cho ngân hàng luyện, không áp đặt cho đề chính thức), 1 nhiệm vụ thực hành phân tích bảng số liệu.
+- **Gói của MVP:** PHY10-02 (công, năng lượng, công suất), PHY10-03 (động lượng), PHY10-04 (chuyển động tròn, biến dạng); xem mục 6 của kế hoạch chính.
 - **Kiểm chất lượng:** tính đại lượng và đơn vị SI, kiểm dấu và hướng vector, test giới hạn v=0 hoặc gia tốc=0 trong mô phỏng phù hợp, đối chiếu đồ thị với công thức đã duyệt. Mô phỏng không thay toàn bộ thí nghiệm trong chương trình.
 - **Chuyên đề:** ứng dụng Vật lí trong nghề nghiệp; Trái Đất/bầu trời; Vật lí và bảo vệ môi trường.
 
@@ -186,7 +187,7 @@ Cột nội dung lấy theo cột lớp 10–12 (NC1). Chữ cái a, b suy từ 
 | Nhóm halogen | Bảng so sánh tính chất và ứng dụng, câu hỏi dựa trên dữ liệu. |
 
 - **YCCĐ minh họa:** mô tả cấu trúc nguyên tử, giải thích xu hướng tuần hoàn, viết và kiểm cân bằng phản ứng, giải thích diễn biến đồ thị động học.
-- **MVP CHEM10-01:** Cấu tạo nguyên tử + xu hướng tuần hoàn, hoặc chủ đề tốc độ phản ứng nếu tổ đang dạy. 1 KHBD, 1 mô phỏng/biểu đồ tương tác, 15 câu được GV duyệt, 1 phiếu offline, 1 rubric giải thích.
+- **Gói mẫu CHEM10-01 (giai đoạn 4):** Cấu tạo nguyên tử + xu hướng tuần hoàn, hoặc chủ đề tốc độ phản ứng nếu tổ đang dạy. 1 KHBD, 1 mô phỏng/biểu đồ tương tác, 15 câu được GV duyệt, 1 phiếu offline, 1 rubric giải thích.
 - **Kiểm chất lượng:** dữ liệu nguyên tố từ nguồn xác nhận; bảo toàn số nguyên tử/điện tích khi tính phương trình; test đơn vị và làm tròn; giáo viên kiểm danh pháp và nội dung. Không hướng dẫn HS tự pha trộn hóa chất, tạo khí độc, phản ứng nguy hiểm. Chỉ mô phỏng hoặc hoạt động an toàn do giáo viên phê duyệt.
 - **Chuyên đề:** cơ sở Hóa học nâng cao; phòng chống cháy nổ (chỉ nhận diện/giáo dục an toàn); thực hành Hóa học và CNTT.
 
@@ -205,7 +206,8 @@ Cột nội dung lấy theo cột lớp 10–12 (NC1). Chữ cái a, b suy từ 
 | Vi sinh vật và virus | Sơ đồ khái niệm, bộ dữ liệu giả, so sánh cấu trúc và ứng dụng, đọc biểu đồ tăng trưởng ở mức an toàn. |
 
 - **YCCĐ minh họa:** phân biệt bào quan theo cấu trúc/chức năng, giải thích vận chuyển qua màng, nhận biết giai đoạn phân bào, phân biệt virus với tế bào từ chứng cứ.
-- **Lát cắt mở rộng BIO10-01:** cấu trúc tế bào và vận chuyển qua màng. 1 sơ đồ tương tác, 1 hoạt động dự đoán–quan sát–giải thích, 15 câu có đáp án/rubric, phiếu offline.
+- **Gói mẫu BIO10-01 (giai đoạn 2, dùng cho học kì I):** cấu trúc tế bào và vận chuyển qua màng. 1 sơ đồ tương tác, 1 hoạt động dự đoán–quan sát–giải thích, 15 câu có đáp án/rubric, phiếu offline.
+- **Gói của MVP:** BIO10-02 (chu kì tế bào, phân bào), BIO10-03 (vi sinh vật), BIO10-04 (virus); xem mục 6 của kế hoạch chính.
 - **Kiểm chất lượng:** nhãn hình đúng, nguồn ảnh có quyền, đối chiếu thuật ngữ, không khẳng định nguyên nhân chỉ từ biểu đồ tương quan. Không dùng mẫu bệnh phẩm thật hoặc hướng dẫn nuôi cấy tác nhân gây bệnh; mô phỏng hoặc dữ liệu giả.
 - **Chuyên đề lựa chọn:** công nghệ tế bào; công nghệ enzyme; ứng dụng vi sinh vật xử lý ô nhiễm (học liệu khái niệm, không hướng dẫn thực nghiệm sinh học rủi ro).
 
@@ -403,7 +405,7 @@ Không đặt mốc "toàn bộ môn" nếu chưa có catalog bắt buộc/lựa
 
 ### 8.1. Phạm vi áp dụng
 
-Công nghệ, cách triển khai và thứ tự tính năng theo mục 4–7 của [kế hoạch chính](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2). Mục này chỉ nêu yêu cầu mà mọi lựa chọn công nghệ đều phải đáp ứng:
+Công nghệ, cách triển khai và thứ tự tính năng theo mục 4–7 của [kế hoạch chính](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v3). Mục này chỉ nêu yêu cầu mà mọi lựa chọn công nghệ đều phải đáp ứng:
 
 - Hiển thị tốt trên điện thoại; công thức dạng KaTeX/MathML; đồ thị nhẹ, có văn bản thay thế; dùng được bằng bàn phím; bản in đen trắng dễ đọc.
 - Gọi LLM từ máy chủ, có hạn mức và nhật ký; không ghi khóa API vào `os.environ` dùng chung như demo hiện tại (`app.py`).
@@ -454,7 +456,7 @@ CompetencyFramework/Indicator: framework_code (NLS, AI, ATM), issuer, source_rev
 
 DigitalAIModule: 12 tiết cốt lõi theo lớp/năm và các chuyên đề mở rộng; lesson allocations có thời lượng, trạng thái reviewer, offline alternative; không đếm trùng tiết lồng ghép.
 
-TeacherCompetencyProfile: tự đánh giá nhóm A/B/C (nội bộ), evidence theo TT18, mentor, buổi hỗ trợ và trạng thái; không công khai xếp hạng giáo viên. PortfolioEvidence: mã người học giả danh khi cần, tách khóa định danh, quyền GV/trường, thời hạn lưu, export đã loại thông tin định danh; chỉ dùng dữ liệu giả ở MVP.
+TeacherCompetencyProfile: tự đánh giá nhóm A/B/C (nội bộ), evidence theo TT18, mentor, buổi hỗ trợ và trạng thái; không công khai xếp hạng giáo viên. PortfolioEvidence: mã người học giả danh khi cần, tách khóa định danh, quyền GV/trường, thời hạn lưu, export đã loại thông tin định danh; chỉ dùng dữ liệu giả cho đến khi trường duyệt quy chế dữ liệu.
 
 ### 8.4. Workflow biên soạn, phản biện và phát hành
 
@@ -483,7 +485,7 @@ Inventory theo hash, loại M1/M2/M3/M4, tác giả/nguồn/giấy phép, địn
 
 ## IX. Hỗ trợ giáo viên trong pilot
 
-Lộ trình, sprint, nguồn lực và ngân sách theo mục 7–9 của [kế hoạch chính](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v2).
+Lộ trình, sprint, nguồn lực và ngân sách theo mục 7–9 của [kế hoạch chính](../curriculum/upper-secondary/ke-hoach-he-thong-web-thpt-10-12-v3).
 
 ### 9.1. Chu trình PDCA 4 tuần
 
@@ -511,6 +513,8 @@ Bộ test tối thiểu: 12 validation fixtures (mỗi môn/khối), 4 sai môn/
 
 ### 10.1. Ca nghiệm thu chi tiết bổ sung
 
+Ca kiểm của các gói MVP nằm ở mục 6.3–6.5 của kế hoạch chính. Các ca dưới đây dùng khi mở gói tương ứng và cho kiểm thử chung.
+
 PHY10-01: bảng t(s)=0,1,2,3,4 và v(m/s)=2,1,0,−1,−2. Vẽ đồ thị có nhãn, slope −1 m/s², đổi chiều tại 2 s, độ dịch chuyển 0 m (diện tích có dấu +2 và −2), quãng đường 4 m. Không nhầm tổng đại số với quãng đường. Một revision xuất HTML mở khi tắt mạng và phiếu in tương đương, đáp án tách riêng; không cần đăng nhập hoặc request bên ngoài.
 
 CHEM10-01: câu mẫu cấu tạo nguyên tử/bảng tuần hoàn/liên kết theo chủ đề GV chốt, validator kiểm số proton/electron/điện tích và đáp án, mô hình/flashcard + phiếu offline; phản biện độc lập giải tất cả câu trước duyệt.
@@ -523,10 +527,9 @@ KPI: số tài nguyên unique qua review/nguồn/quyền và version, tỷ lệ 
 
 ### 10.2. Quyết định cần xác nhận
 
-1. Có chấp nhận bốn đề xuất ở mục 1.1 không?
-2. Bộ sách, ấn bản và lịch học kỳ của trường pilot, để ánh xạ YCCĐ đến từng bài.
-3. Chủ đề Hóa học 10 làm lát cắt đầu tiên (nguyên tử và bảng tuần hoàn, hay tốc độ phản ứng).
-4. Giáo viên phụ trách và người phản biện của từng môn.
-5. Ứng dụng THPT đặt ở repo riêng tư hay trong AI4Edu (hiện công khai).
+1. Bộ sách, ấn bản và kế hoạch dạy học học kì II của trường pilot, để ánh xạ YCCĐ đến từng bài.
+2. Người soạn và người duyệt của Vật lí 10 và Sinh học 10.
+3. Sản phẩm Sinh học 10 của lớp 62 có thể dùng lại.
+4. Ứng dụng THPT đặt ở repo riêng tư hay trong AI4Edu (hiện công khai).
 
 **Nơi tham khảo cho dữ liệu 12 gói:** TT32/2018, phụ lục môn Toán phần V (trang in của từng phụ lục: lớp 10 bắt đầu sau trang 78, lớp 11 trang 89, lớp 12 trang 105); phụ lục Vật lí phần V bảng mạch, trang 7–9; Hóa học phần V, trang 7–10; Sinh học phần V, trang 7–12. Xem [bản PDF nguyên văn các phụ lục](https://api-v5.hanoisoft.com.vn/storage/bactuliem/tieuhocdongngacb/ckfinder/userfiles/files/thong-tu-32-2018-tt-bgddt-ban-hanh-chuong-trinh-giao-duc-pho-thong-moi%20%281%29.pdf). Khi sinh curriculum registry thực thi cần lưu đủ URL, trang, version, text/summary chuẩn và hash, giáo viên bộ môn kiểm từng YCCĐ. Không tuyên bố mọi YCCĐ đã được nhập/duyệt trong bản phương án này.
